@@ -29,21 +29,51 @@
     --lh-link: 1rem;
 }
 
+html {
+    font-size: 16px;
+    scroll-behavior: smooth;
+}
+
 body {
     width: 100%;
     height: 100dvh;
     background-color: var(--background-primary);
-    padding-inline: 2rem;
+    display: flex;
+    justify-content: center;
+    font-family: 'Inter', sans-serif;
+    font-size: var(--font-size);
+    line-height: var(--lh-text);
+}
+a{
+    font-size: var(--font-link);
+    line-height: var(--lh-link);
 }
 
-.flex {
-    display: flex;
+h1 {
+    font-size: var(--font-title);
+    line-height: var(--lh-title);
 }
+
+main {
+    width: 100%;
+    max-width: 400px;
+    height: 100dvh;
+    padding-inline: 32px;
+}
+
+
 
 .desktop-only {
-    /* display: none; */
+    display: none;
 }
 
 .gap0-5 {
     gap: .5rem;
+}
+
+
+@media (min-width: 768px) {
+  .desktop-only {
+    display: flex;
+  }
 }
