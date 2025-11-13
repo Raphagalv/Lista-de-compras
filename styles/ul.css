@@ -47,7 +47,11 @@ ul li .delete img {
 
 .alerta {
     position: fixed;
-    bottom: 20px;
+    bottom: 100px;
+
+    width: 80%;
+    height: 44px;
+
     left: 50%;
     transform: translateX(-50%);
     background-color: var(--color-danger);
