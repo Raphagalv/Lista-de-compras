@@ -1,5 +1,6 @@
 form {
 
+
     & input {
         width: 100%;
         height: 44px;
@@ -25,4 +26,41 @@ form {
             cursor: pointer;            
         }
     }
+}
+
+@media (min-width: 768px) {
+    form {
+
+        display: flex;
+        gap: 8px;
+        margin-bottom: 40px;
+
+        & input {
+            width: 100%;            
+        }
+
+        & button {
+            width: 200px;
+        }
+    }
+}
+
+@media (min-width: 1480px) {
+    form {
+
+        display: flex;
+        gap: 8px;
+        margin-bottom: 40px;
+
+        & input {
+            width: 100%;
+            height: 50px;            
+        }
+
+        & button {
+            width: 250px;
+            height: 50px;
+        }
+    }
+
 }

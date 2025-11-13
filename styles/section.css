@@ -12,3 +12,17 @@ section .voltar {
     text-decoration: none;
     color: var(--color-brand);
 }
+
+@media (min-width: 768px) {
+    
+    section {
+        margin-block: 66px 44px;
+    }
+}
+
+@media (min-width: 1480px) {
+    section {
+        margin-block: 80px 44px;
+    }
+
+}

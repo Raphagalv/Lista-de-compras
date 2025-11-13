@@ -32,11 +32,10 @@
 html {
     font-size: 16px;
     scroll-behavior: smooth;
+    
 }
 
 body {
-    width: 100%;
-    height: 100dvh;
     background-color: var(--background-primary);
     display: flex;
     justify-content: center;
@@ -44,7 +43,8 @@ body {
     font-size: var(--font-size);
     line-height: var(--lh-text);
 }
-a{
+
+a {
     font-size: var(--font-link);
     line-height: var(--lh-link);
 }
@@ -75,7 +75,36 @@ main {
 
 
 @media (min-width: 768px) {
-  .desktop-only {
-    display: flex;
-  }
+
+    main {
+        width: 100%;
+        max-width: 1366px;
+        height: 100dvh;
+        padding-inline: 300px;
+        padding-bottom: 120px;
+        overflow-y: auto;
+    }
+
+
+    .desktop-only {
+        display: flex;
+    }
+}
+
+@media (min-width: 1480px) {
+
+    main {
+        width: 100%;
+        max-width: 1920px;
+        height: 100dvh;
+        padding-inline: 370px;
+        padding-bottom: 137px;
+        overflow-y: auto;
+        margin: auto;
+    }
+
+
+    .desktop-only {
+        display: flex;
+    }
 }

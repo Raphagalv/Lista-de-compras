@@ -65,3 +65,23 @@ ul li .delete img {
     z-index: 1000;
     animation: fadeInOut 3s ease forwards;
 }
+
+
+@media (min-width: 768px) {
+    .alerta {
+        bottom: 100px;
+
+        width: 40%;
+        height: 44px;
+    }
+
+}
+
+@media (min-width: 1480px) {
+    .alerta {
+        bottom: 100px;
+
+        width: 40%;
+        height: 44px;
+    }
+}
